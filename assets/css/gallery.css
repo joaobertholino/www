@@ -34,8 +34,9 @@
 
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 240px));
     align-items: start;
+    justify-content: start;
     gap: clamp(1rem, 2.5vw, 1.75rem);
 }
 
