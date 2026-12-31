@@ -8,6 +8,10 @@
     --line: #34383c;
     --page-gutter: clamp(1rem, 3vw, 2rem);
 }
+::selection {
+    background: var(--link);
+    color: var(--background);
+}
 * {
     margin: 0;
     padding: 0;
