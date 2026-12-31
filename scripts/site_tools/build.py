@@ -92,7 +92,7 @@ PAGES = {
         "title": "Manuscripts · Mathematical Apology",
         "og_title": "Manuscripts · Mathematical Apology",
         "canonical_path": "/manuscripts.html",
-        "description": "PDF previews of mathematical manuscripts.",
+        "description": "NOTE: These manuscripts are provided for study purposes only and may contain errors.",
         "styles": ("./assets/css/pdf-previews.css",),
         "scripts": ("./assets/js/pdf-previews.js",),
     },
