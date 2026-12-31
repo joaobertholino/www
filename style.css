@@ -1,16 +1,16 @@
 :root {
-    color-scheme: dark;
-    --background: #000000;
-    --text: #e8e4dc;
-    --muted: #aaa6b8;
-    --link: #aaa6d9;
-    --link-hover: #dddaec;
-    --line: #34383c;
+    color-scheme: light;
+    --background: #ffeef7;
+    --text: #494949;
+    --muted: #6d5965;
+    --link: #683b89;
+    --link-hover: #4f2b6b;
+    --line: #ddc8d3;
     --page-gutter: clamp(1rem, 3vw, 2rem);
 }
 ::selection {
     background: var(--link);
-    color: var(--background);
+    color: #ffffff;
 }
 * {
     margin: 0;

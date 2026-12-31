@@ -136,7 +136,7 @@ def common_head(page: dict[str, object]) -> str:
         <meta name="robots" content="index, follow" />
         <meta name="referrer" content="no-referrer" />
         <meta name="format-detection" content="telephone=no" />
-        <meta name="theme-color" content="#151719" />
+        <meta name="theme-color" content="#ffeef7" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="{og_title}" />
         <meta property="og:description" content="{description}" />

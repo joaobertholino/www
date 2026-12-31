@@ -19,7 +19,7 @@
 
 .gallery-menu-button[aria-selected="true"] {
     border-bottom-color: var(--link);
-    color: var(--text);
+    color: var(--link);
 }
 
 .gallery-menu-button:focus-visible,
@@ -80,16 +80,16 @@
     width: min(94vw, 1100px);
     max-width: none;
     max-height: 92vh;
-    overflow: auto;
+    overflow: hidden;
     padding: 1rem;
     border: 1px solid var(--line);
     border-radius: 4px;
-    background: #101214;
+    background: #ffeef7;
     color: var(--text);
 }
 
 .gallery-lightbox::backdrop {
-    background: rgb(0 0 0 / 58%);
+    background: rgb(73 73 73 / 42%);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
 }
@@ -111,7 +111,7 @@
 .gallery-lightbox-image {
     display: block;
     width: 100%;
-    max-height: 80vh;
+    max-height: min(80vh, calc(92vh - 8.5rem));
     object-fit: contain;
 }
 
