@@ -1,0 +1,120 @@
+.gallery-menus {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    margin: 0 0 1.5rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.gallery-menu-button {
+    min-height: 44px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 0.45rem 0.65rem;
+    background: transparent;
+    color: var(--muted);
+    font: 16px/1.5 system-ui, -apple-system, sans-serif;
+    cursor: pointer;
+}
+
+.gallery-menu-button[aria-selected="true"] {
+    border-bottom-color: var(--link);
+    color: var(--text);
+}
+
+.gallery-menu-button:focus-visible,
+.gallery-panel:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 3px;
+}
+
+.gallery-panel[hidden] {
+    display: none;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    align-items: start;
+    gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.gallery-item {
+    min-width: 0;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    background: var(--line);
+}
+
+.gallery-photo-button {
+    display: block;
+    width: 100%;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.gallery-photo-button:focus-visible,
+.gallery-lightbox-close:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 4px;
+}
+
+.gallery-item figcaption {
+    margin-top: 8px;
+    font-size: 0.95em;
+    overflow-wrap: anywhere;
+}
+
+.gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(94vw, 1100px);
+    max-width: none;
+    max-height: 92vh;
+    overflow: auto;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: #101214;
+    color: var(--text);
+}
+
+.gallery-lightbox::backdrop {
+    background: rgb(0 0 0 / 58%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.gallery-lightbox-close {
+    display: block;
+    min-height: 44px;
+    margin: 0 0 0.5rem auto;
+    border: 0;
+    padding: 0 0.5rem;
+    background: transparent;
+    color: var(--link);
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.gallery-lightbox-image {
+    display: block;
+    width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.gallery-lightbox-caption {
+    margin: 0.75rem 0 0;
+    text-align: center;
+}
